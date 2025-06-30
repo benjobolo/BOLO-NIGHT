@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "BOLO NIGHT",
+    "slug": "JeuxDeSoireeNew",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logos/logo_play_store.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "assetBundlePatterns": [
+      "assets/**"
+    ],
+    "splash": {
+      "image": "./assets/logos/logo_complet.png",
+      "resizeMode": "contain",     
+      "backgroundColor" : "#2A2B2E"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logos/logo_complet.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.benjobolo.JeuxDeSoireeNew"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "a55340e4-52e5-4d01-95a7-0aee385461b7"
+      }
+    },
+    "owner": "benjobolo"
+  }
+}

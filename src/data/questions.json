@@ -1,0 +1,457 @@
+[
+    {
+      "theme": "Jeux vidéo",
+      "question": "Quelle entreprise développe la série 'FIFA' ?",
+      "answer": "EA Sports",
+      "drinks": "2"
+    },
+    {
+      "theme": "Culture générale",
+      "question": "Quel est le plus long fleuve du monde ?",
+      "answer": "Le Nil",
+      "drinks": "4"
+    },
+    {
+      "theme": "Cuisine",
+      "question": "Quel fromage utilise-t-on dans une raclette ?",
+      "answer": "Fromage à raclette",
+      "drinks": "3"
+    },
+    {
+      "theme": "Audiovisuel",
+      "question": "Combien de saisons compte la série 'Breaking Bad' ?",
+      "answer": "5",
+      "drinks": "4"
+    },
+    {
+      "theme": "Histoire",
+      "question": "Qui était le chef de l'Allemagne nazie ?",
+      "answer": "Adolf Hitler",
+      "drinks": "2"
+    },
+    {
+      "theme": "Faune et flore",
+      "question": "Quel arbre produit des glands ?",
+      "answer": "Le chêne",
+      "drinks": "2"
+    },
+    {
+      "theme": "Géographie",
+      "question": "Quelle est la capitale de l'Australie ?",
+      "answer": "Canberra",
+      "drinks": "4"
+    },
+    {
+      "theme": "Espace",
+      "question": "Quelle est la planète la plus proche du Soleil ?",
+      "answer": "Mercure",
+      "drinks": "3"
+    },
+    {
+      "theme": "Technologie",
+      "question": "Que signifie 'HTML' ?",
+      "answer": "HyperText Markup Language",
+      "drinks": "5"
+    },
+    {
+      "theme": "Culture générale",
+      "question": "Combien y a-t-il de jours dans une année bissextile ?",
+      "answer": "366",
+      "drinks": "3"
+    },
+    {
+        "theme": "Sujet tendance",
+        "question": "Quel est le réseau social le plus utilisé en 2024 ?",
+        "answer": "TikTok",
+        "drinks": "2"
+      },
+      {
+        "theme": "Culture générale",
+        "question": "Combien de continents y a-t-il sur Terre ?",
+        "answer": "7",
+        "drinks": "3"
+      },
+      {
+        "theme": "Géographie",
+        "question": "Quel pays a pour capitale Lima ?",
+        "answer": "Pérou",
+        "drinks": "4"
+      },
+      {
+        "theme": "Technologie",
+        "question": "Quel est le nom du fondateur de Microsoft ?",
+        "answer": "Bill Gates",
+        "drinks": "2"
+      },
+    
+    
+      {
+        "theme": "Humour",
+        "question": "Pourquoi les plongeurs plongent-ils toujours en arrière et jamais en avant ?",
+        "answer": "Parce que sinon ils tombent dans le bateau",
+        "drinks": "4"
+      },
+      {
+        "theme": "Question piège",
+        "question": "Combien de mois ont 28 jours ?",
+        "answer": "12",
+        "drinks": "5"
+      },
+      {
+        "theme": "Sport",
+        "question": "Combien de joueurs dans une équipe de football ?",
+        "answer": "11",
+        "drinks": "2"
+      },
+      {
+        "theme": "Faune et flore",
+        "question": "Quel animal est le plus rapide du monde ?",
+        "answer": "Guépard",
+        "drinks": "0.3"
+      },
+    
+    
+      {
+        "theme": "Espace",
+        "question": "Combien de planètes dans le système solaire ?",
+        "answer": "8",
+        "drinks": "3"
+      },
+    
+      {
+        "theme": "Cuisine",
+        "question": "Quelle pâte utilise-t-on pour faire une quiche ?",
+        "answer": "Pâte brisée",
+        "drinks": "3.0"
+      },
+    
+      {
+        "theme": "Histoire",
+        "question": "En quelle année a eu lieu la Révolution française ?",
+        "answer": "1789",
+        "drinks": "4"
+      },
+    
+    
+      {
+        "theme": "Audiovisuel",
+        "question": "Dans quelle série apparaît le personnage Tyrion Lannister ?",
+        "answer": "Game of Thrones",
+        "drinks": "2"
+      },
+      
+
+      {
+        "theme": "Culture générale",
+        "question": "Combien de couleurs y a-t-il dans un arc-en-ciel ?",
+        "answer": "7",
+        "drinks": "2"
+      },
+    
+      {
+        "theme": "Culture générale",
+        "question": "Quel signe du zodiaque est représenté par le crabe ?",
+        "answer": "Cancer",
+        "drinks": "2"
+      },
+      {
+        "theme": "Culture générale",
+        "question": " Quel est l'élément chimique numéro 11 du tableau périodique dont le symbole est Na ?",
+        "answer": "Sodium",
+        "drinks": "3"
+      },
+      {
+        "theme": "Culture générale",
+        "question": "Quelle est la hauteur du Burj Khalifa à 10 mètres près ?",
+        "answer": "828 mètres",
+        "drinks": "2"
+      },
+      {
+        "theme": "Culture générale",
+        "question": "Que signifie le \"F\" dans le sigle FBI ?",
+        "answer": "Fédéral",
+        "drinks": "2"
+      },
+      {
+        "theme": "Culture générale",
+        "question": "Le foie gras est un mets français typiquement préparé à partir de quelle partie d'un canard ou d'une oie ?",
+        "answer": "Foie",
+        "drinks": "0.10"
+      },
+      {
+        "theme": "Culture générale",
+        "question": "Combien d'étoiles figurent sur le drapeau de l'Union européenne ?",
+        "answer": "12",
+        "drinks": "3"
+      },
+      {
+        "theme": "Culture générale",
+        "question": "Que signifient les lettres du fuseau horaire GMT (en anglais) ?",
+        "answer": "Greenwich Mean Time",
+        "drinks": "2"
+      },
+      {
+        "theme": "Culture générale",
+        "question": "Quelle est la langue officielle la plus parlée à Cuba ?",
+        "answer": "Espagnol",
+        "drinks": "2"
+      },
+      {
+        "theme": "Technologie",
+        "question": "Le service d'hébergement de fichiers \"Google Drive\" a été lancé en quelle année ?",
+        "answer": "2012",
+        "drinks": "2"
+      },
+      {
+        "theme": "Connaissances générales",
+        "question": "La société Hyundai Motor Company a été fondée dans quel pays ?",
+        "answer": "Corée du Sud",
+        "drinks": "2"
+      },
+      {
+        "theme": "Connaissances générales",
+        "question": "La zone 51 est située dans quel État américain ?",
+        "answer": "Nevada",
+        "drinks": "2"
+      },
+      {
+        "theme": "Connaissances générales",
+        "question": "Quel est le nom du personnage principal de la série : Dead Space ?",
+        "answer": "Isaac Clarke",
+        "drinks": "2"
+      },
+      {
+        "theme": "Connaissances générales",
+        "question": "Quel est le plus grand organe du corps humain ?",
+        "answer": "La peau",
+        "drinks": "5.0"
+      },
+      {
+        "theme": "Connaissances générales",
+        "question": "Qu'est-ce que la cynophobie ?",
+        "answer": "La peur des clébards",
+        "drinks": "3.0"
+      },
+      {
+        "theme": "Jeux vidéos",
+        "question": "Dans quel jeu Waluigi est-il apparu pour la première fois ?",
+        "answer": "Mario Tennis 64 (N64)",
+        "drinks": "2"
+      },
+      {
+        "theme": "Connaissances générales",
+        "question": "Quel pays, sans compter le Japon, compte le plus grand nombre de personnes d'origine japonaise ?",
+        "answer": "Brésil",
+        "drinks": "2"
+      },
+      {
+        "theme": "Connaissances générales",
+        "question": "Quelle est la deuxième langue maternelle la plus parlée en Espagne en termes de nombre de locuteurs ?",
+        "answer": "Catalan",
+        "drinks": "2"
+      },
+      {
+        "theme": "Connaissances générales",
+        "question": "Le type \"fée\" a fait son apparition dans quelle génération des jeux de la série Pokemon ?",
+        "answer": "6ème",
+        "drinks": "2"
+      },
+      {
+        "theme": "Connaissances générales",
+        "question": "En quelle année Apple Inc. a-t-elle été fondée ?",
+        "answer": "1976",
+        "drinks": "2"
+      },
+      {
+        "theme": "Connaissances générales",
+        "question": "Quel est le nom donné aux dictateurs militaires japonais qui ont gouverné le pays entre le 12e et le 19e siècle ?",
+        "answer": "Shogun",
+        "drinks": "2"
+      },
+      {
+        "theme": "Audiovisuel",
+        "question": "Quand le site web Facebook a-t-il été lancé ?",
+        "answer": "2004",
+        "drinks": "2"
+      },
+        {
+          "theme": "Technologie",
+          "question": "En quelle année le premier iPod d'Apple a-t-il été lancé ?",
+          "answer": "2001",
+          "drinks": "2"
+        },
+      {
+        "theme": "Connaissances générales",
+        "question": "Quelle est l'unité monétaire au Laos ?",
+        "answer": " Le Kip",
+        "drinks": "2"
+      },
+      {
+        "theme": "Connaissances générales",
+        "question": "Quels sont les trois Pokemon de départ disponibles dans Pokemon Noir et Blanc ?",
+        "answer": "Vipélierre, Gruikui , Moustillon ",
+        "drinks": "4.0"
+      },
+      {
+        "theme": "Connaissances générales",
+        "question": "Quelle était la destination du vol MH370 disparu ?",
+        "answer": "Pékin",
+        "drinks": "2"
+      },
+      {
+        "theme": "Connaissances générales",
+        "question": "Dans le code Morse, quelle lettre est indiquée par 3 points ?",
+        "answer": "S",
+        "drinks": "3.0"
+      },
+      {
+        "theme": "Connaissances générales",
+        "question": "Quel vêtement est généralement porté par un Écossais lors d'un mariage ?",
+        "answer": "Kilt",
+        "drinks": "0.5"
+      },
+      {
+        "theme": "Sports",
+        "question": "Quel a été le score final du match Allemagne - Brésil de la Coupe du Monde de la FIFA 2014 ?",
+        "answer": "7 - 1",
+        "drinks": "2"
+      },
+      {
+        "theme": "Sports",
+        "question": "Combien de joueurs de football devraient être sur le terrain en même temps ?",
+        "answer": "22",
+        "drinks": "2"
+      },
+      {
+        "theme": "Sports",
+        "question": "Quel est le nom du stade de Manchester United ?",
+        "answer": "Old Trafford",
+        "drinks": "2.0"
+      },
+      {
+        "theme": "Sports",
+        "question": "Quel pays a accueilli la Coupe du Monde de la FIFA 2018 ?",
+        "answer": "Russie",
+        "drinks": "0.2"
+      },
+      {
+        "theme": "Sports",
+        "question": "Combien de points LeBron James a-t-il marqués lors de son premier match en NBA ?",
+        "answer": "25",
+        "drinks": "2.0"
+      },
+      {
+        "theme": "Sports",
+        "question": "Qui a remporté le championnat du monde des pilotes de Formule 1 en 2017 ?",
+        "answer": "Lewis Hamilton",
+        "drinks": "2"
+      },
+      {
+        "theme": "Sports",
+        "question": "Qui a remporté la Ligue des champions de l'UEFA en 2015 ?",
+        "answer": "Le FC Barcelone",
+        "drinks": "2"
+      },
+      {
+        "theme": "Sports",
+        "question": "Qui est souvent appelé \"le Maestro\" dans le circuit du tennis masculin ?",
+        "answer": "Roger Federer",
+        "drinks": "2"
+      },
+      {
+        "theme": "Sports",
+        "question": "Qui a remporté la Ligue des champions de l'UEFA en 2017 ?",
+        "answer": "Real Madrid C.F.",
+        "drinks": "2"
+      },
+      {
+        "theme": "Sports",
+        "question": "Quelle équipe nationale a remporté l'édition 2016 du Championnat d'Europe de l'UEFA ?",
+        "answer": "Portugal",
+        "drinks": "2"
+      },
+      {
+        "theme": "Sports",
+        "question": "Quel est le surnom du club de rugby de la ville de Northampton ?",
+        "answer": "Les Saints",
+        "drinks": "3.0"
+      },
+      {
+        "theme": "Sports",
+        "question": "Quel joueur de la NBA a remporté le titre de Most Valuable Player pour la saison 1999-2000 ?",
+        "answer": "Shaquille O'Neal",
+        "drinks": "3.0"
+      },
+      {
+        "theme": "Sports",
+        "question": "Quel pays a accueilli la Coupe du monde de football en 2006 ?",
+        "answer": "Allemagne",
+        "drinks": "2"
+      },
+      {
+        "theme": "Sports",
+        "question": "En 2016, qui a remporté le championnat du monde des constructeurs de Formule 1 pour la troisième fois consécutive ?",
+        "answer": "Mercedes-AMG Petronas",
+        "drinks": "2"
+      },
+      {
+        "theme":"Sport",
+        "question": "Quel est le record du monde du 100m ?",
+        "answer":" 9'58 sec",
+        "drinks": "3" 
+      },
+      
+      
+      
+      {
+        "theme":" Géographie",
+        "question": "Quelle est la capitaleDe du Kazakhstan ?",
+        "answer": "Astana",
+        "drinks": "5.0" 
+      },
+      {
+        "theme":" Physique/chimie",
+        "question":" Quel est l'atome le plus présent dans l'univers ?",
+        "answer":" l'hydrogène",
+        "drinks": "3"
+      },
+      {
+        "theme": "Sport",
+        "question":" Quel club a remporté la coupe de France de football 2023 ?",
+        "answer": "Toulouse fc" ,
+        "drinks": "5" 
+      },
+      {
+        "theme":" sport",
+        "question": "Combien de point vaut un drop au rugby",
+        "answer": "3 points",
+        "drinks": "3" 
+      },
+      {
+        "theme": "loisir", 
+        "question":" Qui a écrit la série de livre 'Le seigneur des anneaux' ?",
+        "answer": "J.R.R Tolkien",
+        "drinks": "5" 
+      },
+      {
+        "theme" : "Histoire",
+        "question":" En quelle année s'est déroulée la bataille de Marignan ?",
+        "answer": "1515",
+        "drinks": "2" 
+      },
+      {
+        "theme": "Physique/chimie",
+        "question":" Combien de mètres représentent une mile",
+        "answer": "1609 m",
+        "drinks": "10.0"
+      },
+      {
+        "theme": "geographie",
+        "question":"Quelle est la capitale du Canada",
+        "answer":"Ottawa",
+        "drinks":"3"
+      }
+      
+  
+  ]
+  
