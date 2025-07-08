@@ -100,7 +100,7 @@ const ChooseNumberGame: React.FC<ChooseNumberGameProps> = ({
       message = `Vous distribuez ${dice1} gorgées`;
     } else if (rolledNumber === currentPlayer.number) {
       displayValue = value.toString();
-      message = 'TOUT LE MONDE BOIT 5 GORGEES';
+      message = 'TOUT LES AUTRES JOUEURS BOIVENT 5 GORGEES';
     } else {
       const targetPlayer = players.find(p => p.number === rolledNumber);
       if (targetPlayer) {

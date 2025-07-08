@@ -57,6 +57,17 @@ const QuizGame: React.FC<QuizGameProps> = ({ players, questionsPerPlayer, onBack
     // Initialise le pool si vide
     if (questionPool.length === 0) {
       questionPool = [...questionsData];
+      const themes = questionPool.map(q => q.theme.trim().toLowerCase());
+      const themeCounts: { [key: string]: number } = {};
+      themes.forEach(theme => {
+        themeCounts[theme] = (themeCounts[theme] || 0) + 1;
+      });
+      const uniqueThemes = Object.keys(themeCounts).sort();
+      console.log("Liste des thèmes avec le nombre de questions :\n");
+      uniqueThemes.forEach(theme => {
+        console.log(`- ${theme} : ${themeCounts[theme]} question(s)`);
+      });
+      console.log([...questionsData].length);
     }
     setQuestions([...questionPool]);
   }, []);

@@ -8,7 +8,10 @@ import GamesScreen from './src/screens/GamesScreen';
 import MayaScreen from './src/screens/Maya/MayaScreen';
 import ChooseNumberScreen from './src/screens/ChooseNumber/ChooseNumberScreen';
 import QuizGameScreen from './src/screens/Quiz/QuizGameScreen';
-import MemoryScreen from './src/screens/Memory/MemoryScreen'
+import MemoryScreen from './src/screens/Memory/MemoryScreen';
+import PMUScreen from './src/screens/PMU/PMUScreen';
+import PurpleScreen from './src/screens/Purple/PurpleScreen';
+import Settings from './src/screens/Settings/SettingsScreen';
 
 import DiceScreen from './src/screens/DiceGame/DiceGameScreen';
 import { usePreloadAssets } from './src/hooks/usePreloadAssets';
@@ -51,6 +54,9 @@ export default function App() {
           <Stack.Screen name="ChooseNumber" component={ChooseNumberScreen} />
           <Stack.Screen name="Quiz" component={QuizGameScreen} />
           <Stack.Screen name="Memory" component={MemoryScreen} />
+          <Stack.Screen name="PMU" component={PMUScreen} />
+          <Stack.Screen name="Purple" component={PurpleScreen} />
+          <Stack.Screen name="Settings" component={Settings} />
 
         </Stack.Navigator>
         <StatusBar style="light" />

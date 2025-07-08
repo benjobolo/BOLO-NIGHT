@@ -3,8 +3,8 @@
     "name": "BOLO NIGHT",
     "slug": "JeuxDeSoireeNew",
     "version": "1.0.0",
-    "orientation": "portrait",
-    "icon": "./assets/logos/logo_play_store.png",
+    "orientation": "default",
+    "icon": "./assets/logos/Logo_play_store.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "assetBundlePatterns": [

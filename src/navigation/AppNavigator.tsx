@@ -8,6 +8,9 @@ import MayaScreen from '../screens/Maya/MayaScreen';
 import ChooseNumberScreen from '../screens/ChooseNumber/ChooseNumberScreen';
 import QuizGameScreen from '../screens/Quiz/QuizGameScreen';
 import MemoryScreen from '../screens/Memory/MemoryScreen';
+import PMUScreen from '../screens/PMU/PMUScreen';
+import PurpleScreen from '../screens/Purple/PurpleScreen';
+
 
 import DiceScreen from '../screens/DiceGame/DiceGameScreen'
 
@@ -20,6 +23,8 @@ export type RootStackParamList = {
   ChooseNumber: undefined;
   Quiz: undefined;
   Memory: undefined;
+  PMU:undefined;
+  Purple:undefined;
 };
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
@@ -40,6 +45,8 @@ export default function AppNavigator() {
         <Stack.Screen name="ChooseNumber" component={ChooseNumberScreen} />
         <Stack.Screen name="Quiz" component={QuizGameScreen} />
         <Stack.Screen name="Memory" component={MemoryScreen} />
+        <Stack.Screen name="PMU" component={PMUScreen} />
+        <Stack.Screen name="Purple" component={PurpleScreen} />
 
       </Stack.Navigator>
     </NavigationContainer>

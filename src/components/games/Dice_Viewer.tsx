@@ -140,14 +140,14 @@ const Dice_Viewer = forwardRef<DiceViewerHandle, DiceViewerProps>(
       glContext.current = gl;
       renderer.current = new Renderer({ gl });
       renderer.current.setSize(gl.drawingBufferWidth, gl.drawingBufferHeight);
-      
+
       // Lumière
       const ambientLight = new THREE.AmbientLight(0xffffff, 1.2);
       scene.current.add(ambientLight);
       const directionalLight = new THREE.DirectionalLight(0xffffff, 0.8);
       directionalLight.position.set(5, 10, 7.5);
       scene.current.add(directionalLight);
-      
+
       // Empêche le double chargement
       if (modelLoadedRef.current) {
         return;
@@ -165,11 +165,11 @@ const Dice_Viewer = forwardRef<DiceViewerHandle, DiceViewerProps>(
             createDices(gltf, diceCount, color);
           } catch (e) {
             console.error('Erreur lors de l\'ajout des dés à la scène:', e);
-          }
+                    }
           setLoading(false);
           if (typeof onReady === 'function') onReady();
         }).catch((error: any) => {
-          console.error('Erreur de chargement du dé 3D:', error);
+            console.error('Erreur de chargement du dé 3D:', error);
           setLoading(false);
         });
       } catch (error) {
@@ -292,8 +292,8 @@ const Dice_Viewer = forwardRef<DiceViewerHandle, DiceViewerProps>(
     }
     return (
       <TouchableWithoutFeedback onPress={rollDice}>
-        <View style={{ flex: 1, width: '100%' }}>
-          <GLView style={{ flex: 1, width: '100%' }} onContextCreate={onContextCreate} />
+      <View style={{ flex: 1, width: '100%' }}>
+        <GLView style={{ flex: 1, width: '100%' }} onContextCreate={onContextCreate} />
           {playerNames.length > 0 && (
             <View style={{ flexDirection: 'row', justifyContent: 'center', marginTop: 8 }}>
               {Array.from({ length: diceCount }).map((_, i) => (
@@ -313,7 +313,7 @@ const Dice_Viewer = forwardRef<DiceViewerHandle, DiceViewerProps>(
               </View>
             </View>
           )}
-        </View>
+      </View>
       </TouchableWithoutFeedback>
     );
   }

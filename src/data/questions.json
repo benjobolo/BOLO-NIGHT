@@ -12,46 +12,40 @@
       "drinks": "4"
     },
     {
-      "theme": "Cuisine",
-      "question": "Quel fromage utilise-t-on dans une raclette ?",
-      "answer": "Fromage à raclette",
-      "drinks": "3"
-    },
-    {
-      "theme": "Audiovisuel",
+      "theme": "Cinéma/Séries/Animés",
       "question": "Combien de saisons compte la série 'Breaking Bad' ?",
       "answer": "5",
       "drinks": "4"
     },
     {
-      "theme": "Histoire",
+      "theme": "Histoire/Géographie",
       "question": "Qui était le chef de l'Allemagne nazie ?",
       "answer": "Adolf Hitler",
       "drinks": "2"
     },
     {
-      "theme": "Faune et flore",
+      "theme": "Sciences & nature",
       "question": "Quel arbre produit des glands ?",
       "answer": "Le chêne",
       "drinks": "2"
     },
     {
-      "theme": "Géographie",
+      "theme": "Histoire/Géographie",
       "question": "Quelle est la capitale de l'Australie ?",
       "answer": "Canberra",
       "drinks": "4"
     },
     {
-      "theme": "Espace",
+      "theme": "Espace/Astronomie",
       "question": "Quelle est la planète la plus proche du Soleil ?",
       "answer": "Mercure",
       "drinks": "3"
     },
     {
-      "theme": "Technologie",
+      "theme": "Technologie/Informatique",
       "question": "Que signifie 'HTML' ?",
       "answer": "HyperText Markup Language",
-      "drinks": "5"
+      "drinks": "3.0"
     },
     {
       "theme": "Culture générale",
@@ -60,25 +54,25 @@
       "drinks": "3"
     },
     {
-        "theme": "Sujet tendance",
+        "theme": "Actualité/Tendances",
         "question": "Quel est le réseau social le plus utilisé en 2024 ?",
         "answer": "TikTok",
         "drinks": "2"
       },
       {
-        "theme": "Culture générale",
+        "theme": "Histoire/Géographie",
         "question": "Combien de continents y a-t-il sur Terre ?",
         "answer": "7",
         "drinks": "3"
       },
       {
-        "theme": "Géographie",
+        "theme": "Histoire/Géographie",
         "question": "Quel pays a pour capitale Lima ?",
         "answer": "Pérou",
         "drinks": "4"
       },
       {
-        "theme": "Technologie",
+        "theme": "Technologie/Informatique",
         "question": "Quel est le nom du fondateur de Microsoft ?",
         "answer": "Bill Gates",
         "drinks": "2"
@@ -86,13 +80,13 @@
     
     
       {
-        "theme": "Humour",
+        "theme": "Divers",
         "question": "Pourquoi les plongeurs plongent-ils toujours en arrière et jamais en avant ?",
         "answer": "Parce que sinon ils tombent dans le bateau",
         "drinks": "4"
       },
       {
-        "theme": "Question piège",
+        "theme": "Divers",
         "question": "Combien de mois ont 28 jours ?",
         "answer": "12",
         "drinks": "5"
@@ -104,29 +98,29 @@
         "drinks": "2"
       },
       {
-        "theme": "Faune et flore",
-        "question": "Quel animal est le plus rapide du monde ?",
+        "theme": "Sciences & nature",
+        "question": "Quel est l'animal terrestre le plus rapide du monde ?",
         "answer": "Guépard",
         "drinks": "0.3"
       },
     
     
       {
-        "theme": "Espace",
+        "theme": "Espace/Astronomie",
         "question": "Combien de planètes dans le système solaire ?",
         "answer": "8",
         "drinks": "3"
       },
     
       {
-        "theme": "Cuisine",
+        "theme": "Cuisine/Nourriture",
         "question": "Quelle pâte utilise-t-on pour faire une quiche ?",
         "answer": "Pâte brisée",
         "drinks": "3.0"
       },
     
       {
-        "theme": "Histoire",
+        "theme": "Histoire/Géographie",
         "question": "En quelle année a eu lieu la Révolution française ?",
         "answer": "1789",
         "drinks": "4"
@@ -134,7 +128,7 @@
     
     
       {
-        "theme": "Audiovisuel",
+        "theme": "Cinéma/Séries/Animés",
         "question": "Dans quelle série apparaît le personnage Tyrion Lannister ?",
         "answer": "Game of Thrones",
         "drinks": "2"
@@ -197,199 +191,199 @@
         "drinks": "2"
       },
       {
-        "theme": "Technologie",
+        "theme": "Technologie/Informatique",
         "question": "Le service d'hébergement de fichiers \"Google Drive\" a été lancé en quelle année ?",
         "answer": "2012",
         "drinks": "2"
       },
       {
-        "theme": "Connaissances générales",
+        "theme": "Culture générale",
         "question": "La société Hyundai Motor Company a été fondée dans quel pays ?",
         "answer": "Corée du Sud",
         "drinks": "2"
       },
       {
-        "theme": "Connaissances générales",
+        "theme": "Culture générale",
         "question": "La zone 51 est située dans quel État américain ?",
         "answer": "Nevada",
         "drinks": "2"
       },
       {
-        "theme": "Connaissances générales",
+        "theme": "Cinéma/Séries/Animés",
         "question": "Quel est le nom du personnage principal de la série : Dead Space ?",
         "answer": "Isaac Clarke",
         "drinks": "2"
       },
       {
-        "theme": "Connaissances générales",
+        "theme": "Sciences & nature",
         "question": "Quel est le plus grand organe du corps humain ?",
         "answer": "La peau",
         "drinks": "5.0"
       },
       {
-        "theme": "Connaissances générales",
+        "theme": "Culture générale",
         "question": "Qu'est-ce que la cynophobie ?",
         "answer": "La peur des clébards",
         "drinks": "3.0"
       },
       {
-        "theme": "Jeux vidéos",
+        "theme": "Jeux vidéo",
         "question": "Dans quel jeu Waluigi est-il apparu pour la première fois ?",
         "answer": "Mario Tennis 64 (N64)",
         "drinks": "2"
       },
       {
-        "theme": "Connaissances générales",
+        "theme": "Culture générale",
         "question": "Quel pays, sans compter le Japon, compte le plus grand nombre de personnes d'origine japonaise ?",
         "answer": "Brésil",
         "drinks": "2"
       },
       {
-        "theme": "Connaissances générales",
+        "theme": "Culture générale",
         "question": "Quelle est la deuxième langue maternelle la plus parlée en Espagne en termes de nombre de locuteurs ?",
         "answer": "Catalan",
         "drinks": "2"
       },
       {
-        "theme": "Connaissances générales",
+        "theme": "Jeux vidéo",
         "question": "Le type \"fée\" a fait son apparition dans quelle génération des jeux de la série Pokemon ?",
         "answer": "6ème",
         "drinks": "2"
       },
       {
-        "theme": "Connaissances générales",
+        "theme": "Technologie/Informatique",
         "question": "En quelle année Apple Inc. a-t-elle été fondée ?",
         "answer": "1976",
         "drinks": "2"
       },
       {
-        "theme": "Connaissances générales",
+        "theme": "Culture générale",
         "question": "Quel est le nom donné aux dictateurs militaires japonais qui ont gouverné le pays entre le 12e et le 19e siècle ?",
         "answer": "Shogun",
         "drinks": "2"
       },
       {
-        "theme": "Audiovisuel",
+        "theme": "Actualité/Tendances",
         "question": "Quand le site web Facebook a-t-il été lancé ?",
         "answer": "2004",
         "drinks": "2"
       },
         {
-          "theme": "Technologie",
+          "theme": "Technologie/Informatique",
           "question": "En quelle année le premier iPod d'Apple a-t-il été lancé ?",
           "answer": "2001",
           "drinks": "2"
         },
       {
-        "theme": "Connaissances générales",
+        "theme": "Culture générale",
         "question": "Quelle est l'unité monétaire au Laos ?",
         "answer": " Le Kip",
         "drinks": "2"
       },
       {
-        "theme": "Connaissances générales",
+        "theme": "Jeux vidéo",
         "question": "Quels sont les trois Pokemon de départ disponibles dans Pokemon Noir et Blanc ?",
         "answer": "Vipélierre, Gruikui , Moustillon ",
         "drinks": "4.0"
       },
       {
-        "theme": "Connaissances générales",
+        "theme": "Culture générale",
         "question": "Quelle était la destination du vol MH370 disparu ?",
         "answer": "Pékin",
         "drinks": "2"
       },
       {
-        "theme": "Connaissances générales",
+        "theme": "Culture générale",
         "question": "Dans le code Morse, quelle lettre est indiquée par 3 points ?",
         "answer": "S",
         "drinks": "3.0"
       },
       {
-        "theme": "Connaissances générales",
+        "theme": "Culture générale",
         "question": "Quel vêtement est généralement porté par un Écossais lors d'un mariage ?",
         "answer": "Kilt",
         "drinks": "0.5"
       },
       {
-        "theme": "Sports",
+        "theme": "Sport",
         "question": "Quel a été le score final du match Allemagne - Brésil de la Coupe du Monde de la FIFA 2014 ?",
         "answer": "7 - 1",
         "drinks": "2"
       },
       {
-        "theme": "Sports",
+        "theme": "Sport",
         "question": "Combien de joueurs de football devraient être sur le terrain en même temps ?",
         "answer": "22",
         "drinks": "2"
       },
       {
-        "theme": "Sports",
+        "theme": "Sport",
         "question": "Quel est le nom du stade de Manchester United ?",
         "answer": "Old Trafford",
         "drinks": "2.0"
       },
       {
-        "theme": "Sports",
+        "theme": "Sport",
         "question": "Quel pays a accueilli la Coupe du Monde de la FIFA 2018 ?",
         "answer": "Russie",
         "drinks": "0.2"
       },
       {
-        "theme": "Sports",
+        "theme": "Sport",
         "question": "Combien de points LeBron James a-t-il marqués lors de son premier match en NBA ?",
         "answer": "25",
         "drinks": "2.0"
       },
       {
-        "theme": "Sports",
+        "theme": "Sport",
         "question": "Qui a remporté le championnat du monde des pilotes de Formule 1 en 2017 ?",
         "answer": "Lewis Hamilton",
         "drinks": "2"
       },
       {
-        "theme": "Sports",
+        "theme": "Sport",
         "question": "Qui a remporté la Ligue des champions de l'UEFA en 2015 ?",
         "answer": "Le FC Barcelone",
         "drinks": "2"
       },
       {
-        "theme": "Sports",
+        "theme": "Sport",
         "question": "Qui est souvent appelé \"le Maestro\" dans le circuit du tennis masculin ?",
         "answer": "Roger Federer",
         "drinks": "2"
       },
       {
-        "theme": "Sports",
+        "theme": "Sport",
         "question": "Qui a remporté la Ligue des champions de l'UEFA en 2017 ?",
         "answer": "Real Madrid C.F.",
         "drinks": "2"
       },
       {
-        "theme": "Sports",
+        "theme": "Sport",
         "question": "Quelle équipe nationale a remporté l'édition 2016 du Championnat d'Europe de l'UEFA ?",
         "answer": "Portugal",
         "drinks": "2"
       },
       {
-        "theme": "Sports",
+        "theme": "Sport",
         "question": "Quel est le surnom du club de rugby de la ville de Northampton ?",
         "answer": "Les Saints",
         "drinks": "3.0"
       },
       {
-        "theme": "Sports",
+        "theme": "Sport",
         "question": "Quel joueur de la NBA a remporté le titre de Most Valuable Player pour la saison 1999-2000 ?",
         "answer": "Shaquille O'Neal",
         "drinks": "3.0"
       },
       {
-        "theme": "Sports",
+        "theme": "Sport",
         "question": "Quel pays a accueilli la Coupe du monde de football en 2006 ?",
         "answer": "Allemagne",
         "drinks": "2"
       },
       {
-        "theme": "Sports",
+        "theme": "Sport",
         "question": "En 2016, qui a remporté le championnat du monde des constructeurs de Formule 1 pour la troisième fois consécutive ?",
         "answer": "Mercedes-AMG Petronas",
         "drinks": "2"
@@ -404,13 +398,13 @@
       
       
       {
-        "theme":" Géographie",
+        "theme":"Histoire/Géographie",
         "question": "Quelle est la capitaleDe du Kazakhstan ?",
         "answer": "Astana",
         "drinks": "5.0" 
       },
       {
-        "theme":" Physique/chimie",
+        "theme":"Sciences & nature",
         "question":" Quel est l'atome le plus présent dans l'univers ?",
         "answer":" l'hydrogène",
         "drinks": "3"
@@ -422,36 +416,364 @@
         "drinks": "5" 
       },
       {
-        "theme":" sport",
+        "theme":"Sport",
         "question": "Combien de point vaut un drop au rugby",
         "answer": "3 points",
         "drinks": "3" 
       },
       {
-        "theme": "loisir", 
+        "theme": "Art/Littérature/Musique", 
         "question":" Qui a écrit la série de livre 'Le seigneur des anneaux' ?",
         "answer": "J.R.R Tolkien",
         "drinks": "5" 
       },
       {
-        "theme" : "Histoire",
+        "theme" : "Histoire/Géographie",
         "question":" En quelle année s'est déroulée la bataille de Marignan ?",
         "answer": "1515",
         "drinks": "2" 
       },
       {
-        "theme": "Physique/chimie",
+        "theme": "Sciences & nature",
         "question":" Combien de mètres représentent une mile",
         "answer": "1609 m",
         "drinks": "10.0"
       },
       {
-        "theme": "geographie",
+        "theme": "Histoire/Géographie",
         "question":"Quelle est la capitale du Canada",
         "answer":"Ottawa",
         "drinks":"3"
+      },
+      {
+        "theme": "Sciences & nature",
+        "question":"Que permet de mesurer une année-lumière ?",
+        "answer":"Une distance",
+        "drinks":"2"
+      },
+      {
+        "theme": "Espace/Astronomie",
+        "question":"Combien de temps dure la rotation complète de la Lune autour de la Terre ?",
+        "answer":"28 jours",
+        "drinks":"3.0"
+      },{
+        "theme": "Histoire/Géographie",
+        "question":"Qui était le président de la France durant toute la Première Guerre mondiale ?",
+        "answer":"Raymond Poincaré",
+        "drinks":"4.0"
+      },{
+        "theme": "Histoire/Géographie",
+        "question":"En quelle année a eu lieu la bataille de Waterloo ?",
+        "answer":"1815",
+        "drinks":"2"
+      },{
+        "theme": "Histoire/Géographie",
+        "question":"Quelle est la capitale du Bangladesh ?",
+        "answer":"Dacca",
+        "drinks":"2.0"
+      },{
+        "theme": "Cinéma/Séries/Animés",
+        "question":"Quel est le nom du personnage principal de la saga de films d'animation Kung Fu Panda ?",
+        "answer":"Po",
+        "drinks":"3.0"
+      },{
+        "theme": "Sciences & nature",
+        "question":"Au repos, combien de fois en moyenne le coeur d'un homme bat-il en 1 minute ?",
+        "answer":"50 à 80 fois",
+        "drinks":"2.0"
+      },{
+        "theme": "Art/Littérature/Musique",
+        "question":"Comment s'appelle l'art japonais qui consiste à plier le papier pour créer des formes ?",
+        "answer":"Origami",
+        "drinks":"3"
+      },{
+        "theme": "Histoire/Géographie",
+        "question":"A 50 mètres près, quelle est la hauteur de l'Everest ?",
+        "answer":"8849 mètres",
+        "drinks":"3"
+      },{
+        "theme": "Religion",
+        "question":"Lors de quel mois de l'année se déroule l'Epiphanie ?",
+        "answer":"Janvier",
+        "drinks":"2"
+      },{
+        "theme": "Histoire/Géographie",
+        "question":"Quelle est la capitale de la Hongrie ?",
+        "answer":"Budapest",
+        "drinks":"2"
+      },{
+        "theme": "Culture générale",
+        "question":"Quelle ville est considérée comme la capitale de la moutarde ?",
+        "answer":"Dijon",
+        "drinks":"0.4"
+      },{
+        "theme": "Sciences & nature",
+        "question":"En biologie, quelle est la signification de ADN ?",
+        "answer":"Acide Désoxyribonucléique",
+        "drinks":"4.0"
+      },{
+        "theme": "Histoire/Géographie",
+        "question":"De quel continent proviennent les bananes ?",
+        "answer":"L'Asie (bois 5 gorgées si t'as dis l'Afrique sale raciste)",
+        "drinks":"0.2"
+      },{
+        "theme": "Sciences & nature",
+        "question":"Quelle est la molécule chimique principale qui compose le sucre ?",
+        "answer":"Le saccharose",
+        "drinks":"3.0"
+      },{
+        "theme": "Histoire/Géographie",
+        "question":"Qui est le fondateur de l'URSS ?",
+        "answer":"Vladimir Ilitch Lénine",
+        "drinks":"2"
+      },{
+        "theme": "Art/Littérature/Musique",
+        "question":"Qui a inventé le personnage d'Hercule Poirot ?",
+        "answer":"Agatha Christie",
+        "drinks":"3.0"
+      },{
+        "theme": "Histoire/Géographie",
+        "question":"Quel est le second pays le plus vaste du monde après la Russie ?",
+        "answer":"Le Canada",
+        "drinks":"2"
+      },{
+        "theme": "Culture générale",
+        "question":"Quand sont nées les personnes que l'on désigne comme la \"Génération Z\" ?",
+        "answer":"Entre 1995 et 2012",
+        "drinks":"3.0"
+      },{
+        "theme": "Culture générale",
+        "question":"De quoi a peur une personne atteinte d'agoraphobie",
+        "answer":"Peur de la foule",
+        "drinks":"2"
+      },{
+        "theme": "Histoire/Géographie",
+        "question":"A quel département français correspond le n°40 ?",
+        "answer":"Le Département des Landes",
+        "drinks":"4"
+      },{
+        "theme": "Art/Littérature/Musique",
+        "question":"Quel instrument de musique a popularisé le musicien Louis Armstrong ?",
+        "answer":"Le trompette",
+        "drinks":"3"
+      },{
+        "theme": "Culture générale",
+        "question":"Quel était l'ancien nom du \"Brevet des collèges\" en France ?",
+        "answer":"Le BEPC (\"Brevet d'Etudes du Premier Cycle du second degré\")",
+        "drinks":"3.0"
+      },{
+        "theme": "Culture générale",
+        "question":"A qui doit-on les paroles de l'hymne français : La Marseillaise ?",
+        "answer":"Claude Joseph Rouget de Lisle",
+        "drinks":"3"
+      },{
+        "theme": "Histoire/Géographie",
+        "question":"Dans quel pays se trouve le camp de concentration d'Auschwitz ?",
+        "answer":"Pologne",
+        "drinks":"0.3"
+      },{
+        "theme": "Histoire/Géographie",
+        "question":"Quelle est la capitale de la Suisse ?",
+        "answer":"Berne",
+        "drinks":"3"
+      },{
+        "theme": "Culture générale",
+        "question":"Comment s'appelle le quartier financier de Londres ?",
+        "answer":"La City",
+        "drinks":"3.0"
+      },{
+        "theme": "Sciences & nature",
+        "question":"Lorsqu'il cahnte, quel oiseau zinzinule ?",
+        "answer":"La mésange",
+        "drinks":"4.0"
+      },{
+        "theme": "Histoire/Géographie",
+        "question":"Quel était le nom de la ville de New York avant 1664 ?",
+        "answer":"Nouvelle-Amsterdam",
+        "drinks":"2"
+      },{
+        "theme": "Culture générale",
+        "question":"En quelle année l'homme a-t-il marché sur la Lune ?",
+        "answer":"En 1969",
+        "drinks":"3"
+      },{
+        "theme": "Histoire/Géographie",
+        "question":"Qui a été le premier président de la Cinquième République en France ?",
+        "answer":"Charles de Gaulle",
+        "drinks":"3"
+      },{
+        "theme": "Cinéma/Séries/Animés",
+        "question":"Qui a réalisé le film Pulp Fiction ?",
+        "answer":"Quentin Tarantino",
+        "drinks":"2"
+      },{
+        "theme": "Cinéma/Séries/Animés",
+        "question":"Quel acteur a joué dans la série Malcom et dans la série Breaking Bad ?",
+        "answer":"Bryan Cranston",
+        "drinks":"2.0"
+      },{
+        "theme": "Art/Littérature/Musique",
+        "question":"Quel compositeur a écrit les Quatre Saisons ?",
+        "answer":"Vivaldi",
+        "drinks":"3"
+      },{
+        "theme": "Art/Littérature/Musique",
+        "question":"Qui a écrit Le Petit Prince ?",
+        "answer":"Antoine de Saint-Exupéry",
+        "drinks":"3.0"
+      },{
+        "theme": "Sport",
+        "question":"Dans quel sport le terme Eagle est-il utilisé ?",
+        "answer":"Au golf",
+        "drinks":"2"
+      },{
+        "theme": "Sport",
+        "question":"A 100 mètres près, quelle est la distance exacte d'un marathon ?",
+        "answer":"42,195 km",
+        "drinks":"3.0"
+      },{
+        "theme": "Espace/Astronomie",
+        "question":"Quels phénomènes sont directement provqués par l'influence de la Lune ?",
+        "answer":"Les marées",
+        "drinks":"3.0"
+      },{
+        "theme": "Art/Littérature/Musique",
+        "question":"Quel était le surnom donnée au groupe de musique \"The Beatles\" ?",
+        "answer":"The Fab Four",
+        "drinks":"3.0"
+      },{
+        "theme":"Histoire/Géographie", 
+        "question":"Quelle guerre a été surnomée \"La der des der\" ?",
+        "answer":"La première guerre mondiale",
+        "drinks":"2"
+      },{
+        "theme":"Histoire/Géographie", 
+        "question":"Quel évènement a marqué le début de la Révolution Industrielle au XVIII-ème siècle en Anglettere ?",
+        "answer":"L'invention de la machine à vapeur",
+        "drinks":"3.0"
+      },{
+        "theme":"Histoire/Géographie", 
+        "question":"Qui était le président américain pendant la crise des missiles de Cuba ?",
+        "answer":"Jhon F. Kennedy",
+        "drinks":"3"
+      },{
+        "theme":"Histoire/Géographie", 
+        "question":"Quel empereur romain a achevé la construction du Colisée à Rome ?",
+        "answer":"Titus",
+        "drinks":"3.0"
+      },{
+        "theme":"Histoire/Géographie", 
+        "question":"Qui était le dirigeant de l'union soviétique au moment de la chute du mur de Berlin ?",
+        "answer":"Mikhaïl Gorbatchev",
+        "drinks":"2"
+      },{
+        "theme":"Histoire/Géographie", 
+        "question":"Quelle était la capitale de l'empire Byzantin ?",
+        "answer":"Constantinople",
+        "drinks":"2"
+      },{
+        "theme":"Histoire/Géographie", 
+        "question":"Quelle britannique est devenue la première femme premier ministre du Royaume-Uni en 1979 ? ",
+        "answer":"Margaret Thatcher",
+        "drinks":"3.0"
+      },{
+        "theme":"Histoire/Géographie", 
+        "question":"Quel dirigeant a mené la révolution cubaine en 1959 ?",
+        "answer":"Fidel Castro",
+        "drinks":"2"
+      },{
+        "theme":"Histoire/Géographie", 
+        "question":"Quelle province fut rattachée à la France en 1768 ?",
+        "answer":"La Corse",
+        "drinks":"3.0"
+      },{
+        "theme":"Histoire/Géographie", 
+        "question":"En quelle année les femmes ont eu le droit de vote en France ?",
+        "answer":"En 1944",
+        "drinks":"0.4"
+      },{
+        "theme":"Histoire/Géographie", 
+        "question":"Combien d'océans compte la planète Terre ?",
+        "answer":"5 : Atlantique, Pacifique, Indien, Arctique et Austral",
+        "drinks":"2"
+      },{
+        "theme":"Histoire/Géographie", 
+        "question":"Quelle est la capitale du Danemark ?",
+        "answer":"Copenhague",
+        "drinks":"2.0"
+      },{
+        "theme":"Histoire/Géographie", 
+        "question":"Quelle est la 4ème ville la plus peuplée de France ?",
+        "answer":"Toulouse",
+        "drinks":"2"
+      },{
+        "theme":"Histoire/Géographie", 
+        "question":"Combien de pays sont frontaliers avec la Suisse ? Distribue 5 gorgées de plus si tu les cites",
+        "answer":"5 : L'autriche, la France, l'Italie, le Liechtenstein et l'Allemagne",
+        "drinks":"2"
+      },{
+        "theme":"Histoire/Géographie", 
+        "question":"Dans quelle ville américaine se situe la prison d'Alcatraz ?",
+        "answer":"San Francisco",
+        "drinks":"2.0"
+      },{
+        "theme":"Histoire/Géographie", 
+        "question":"Quel canal relie l'océan Atlantique à l'océan Pacifique ?",
+        "answer":"Le canal de Panama",
+        "drinks":"2"
+      },{
+        "theme":"Histoire/Géographie", 
+        "question":"Quelle mer borde la ville italienne de Venise ?",
+        "answer":"La Mer Adriatique",
+        "drinks":"3.0"
+      },
+      {
+        "theme": "Art/Littérature/Musique", 
+        "question":"Quelle est le nom de la femme représentée par La Joconde ?",
+        "answer": "Monna Lisa",
+        "drinks": "3" 
+      },{
+        "theme": "Art/Littérature/Musique", 
+        "question":"Quel est le plus grand musée du monde ?",
+        "answer": "Le Louvre",
+        "drinks": "2" 
+      },{
+        "theme": "Art/Littérature/Musique", 
+        "question":"Dans quelle fable de La Fontaine la morale est \"Rien ne sert de courir, il faut partir à point.\" ?",
+        "answer": "Le Lièvre et la Tortue",
+        "drinks": "2" 
+      },{
+        "theme": "Art/Littérature/Musique", 
+        "question":"Qui a écrit \"Le Rouge et le Noir ?",
+        "answer": "Stendhal",
+        "drinks": "2.0" 
+      },{
+        "theme": "Art/Littérature/Musique", 
+        "question":"Qui est connu comme le \"Roi de la Pop\" ?",
+        "answer": "Michael Jackson",
+        "drinks": "0.10" 
+      },{
+        "theme": "Art/Littérature/Musique", 
+        "question":"Quel groupe a interpété \"Hotel California\" ?",
+        "answer": "The Eagles",
+        "drinks": "3.0" 
+      },{
+        "theme": "Art/Littérature/Musique", 
+        "question":"Quel est le groupe associé à l'album \"Nevermind\" ?",
+        "answer": "Nirvana",
+        "drinks": "2" 
+      },{
+        "theme": "Art/Littérature/Musique", 
+        "question":"Quel groupe à sorti l'album \"Back in Black\" ?",
+        "answer": "AC/DC",
+        "drinks": "2" 
+      },
+      {
+        "theme": "Cinéma/Séries/Animés",
+        "question": "Quel est le réalisateur du film \"Psychose\" sorti en 1960 ?",
+        "answer": "Alfred Hitchcook",
+        "drinks": "3.0"
       }
-      
   
   ]
   

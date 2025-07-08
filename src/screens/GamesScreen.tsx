@@ -24,14 +24,14 @@ const mockGames = [
     id: '2',
     title: 'Maya',
     description: 'Un jeu de dés où le perdant boit !',
-    icon: 'beer',
+    icon: 'dice',
     color: '#4CAF50',
   },
   {
     id: '3',
     title: 'Choisis ton nombre',
     description: 'Un jeu de dés où chaque joueur a son nombre !',
-    icon: 'game-controller',
+    icon: 'dice',
     color: '#2196F3',
   },
   {
@@ -44,18 +44,36 @@ const mockGames = [
   {
     id: '5',
     title: 'Memory',
-    description: 'Jeux d\'alcool où il faut mémoriser des cartes',
+    description: 'Jeu d\'alcool où il faut mémoriser des cartes',
     icon: 'game-controller',
     customIcon:true,
     color: '#C70505',
   },
+  {
+    id: '6',
+    title: 'PMU 🐎',
+    description: 'Jeu de course avec des cartes',
+    icon: 'game-controller',
+    customIcon:true,
+    color: '#82423A',
+  },  {
+    id: '7',
+    title: 'Purple',
+    description: 'Jeu de cartes et de chance',
+    icon: 'game-controller',
+    customIcon:true,
+    color: '#510557',
+    gradientColors: ['#510557', '#000', '#e62200'],
+    gradientStart: { x: 0.85, y: 0.85 },
+    gradientEnd: { x: 0.15, y: 0.15 },
+  },
+  
+  
 
   // Ajoutez d'autres jeux ici
 ];
 
 export default function GamesScreen({ navigation }: GamesScreenProps) {
-  const [showSettings, setShowSettings] = useState(false);
-
   const renderGameItem = ({ item }: { item: typeof mockGames[0] }) => (
     <TouchableOpacity
       style={styles.gameCard}
@@ -68,15 +86,19 @@ export default function GamesScreen({ navigation }: GamesScreenProps) {
           navigation.navigate('ChooseNumber');
         } else if (item.id === '4') {
           navigation.navigate('Quiz');
-        }else if (item.id === '5'){
-          navigation.navigate('Memory')
+        } else if (item.id === '5') {
+          navigation.navigate('Memory');
+        } else if (item.id === '6') {
+          navigation.navigate('PMU');
+        } else if (item.id === '7') {
+          navigation.navigate('Purple');
         }
       }}
     >
       <LinearGradient
-        colors={[item.color, item.color] as const}
-        start={{ x: 0, y: 0 }}
-        end={{ x: 1, y: 1 }}
+        colors={item.gradientColors || [item.color, item.color] as const}
+        start={item.gradientStart || { x: 0, y: 0 }}
+        end={item.gradientEnd || { x: 1, y: 1 }}
         style={styles.gameCardGradient}
       >
         <View style={styles.gameIcon}>
@@ -105,7 +127,7 @@ export default function GamesScreen({ navigation }: GamesScreenProps) {
         <Text style={styles.subtitle}>Jeux de soirée</Text>
         <TouchableOpacity 
           style={styles.settingsButton}
-          onPress={() => setShowSettings(true)}
+          onPress={() => navigation.navigate('Settings')}
         >
           <Ionicons name="settings-outline" size={24} color="#FFFFFF" />
         </TouchableOpacity>
@@ -118,29 +140,6 @@ export default function GamesScreen({ navigation }: GamesScreenProps) {
         contentContainerStyle={styles.list}
       />
 
-      <Modal
-        visible={showSettings}
-        animationType="slide"
-        transparent={true}
-        onRequestClose={() => setShowSettings(false)}
-      >
-        <View style={styles.settingsModal}>
-          <View style={styles.settingsContent}>
-            <LinearGradient
-              colors={['#6C63FF', '#4A42E8'] as const}
-              style={styles.settingsHeader}
-            >
-              <Text style={styles.settingsTitle}>Paramètres</Text>
-              <TouchableOpacity onPress={() => setShowSettings(false)}>
-                <Ionicons name="close" size={24} color="#FFFFFF" />
-              </TouchableOpacity>
-            </LinearGradient>
-            <Text style={styles.settingsText}>
-              Les paramètres seront disponibles dans une future mise à jour.
-            </Text>
-          </View>
-        </View>
-      </Modal>
     </SafeAreaView>
   );
 }
@@ -182,6 +181,8 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     padding: 16,
+    
+
   },
   gameIcon: {
     width: 48,

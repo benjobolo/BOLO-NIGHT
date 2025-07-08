@@ -177,3 +177,4 @@ export default function Dice3DViewer() {
     </TouchableWithoutFeedback>
   );
 }
+ 
