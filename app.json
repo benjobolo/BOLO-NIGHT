@@ -2,7 +2,7 @@
   "expo": {
     "name": "BOLO NIGHT",
     "slug": "JeuxDeSoireeNew",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "default",
     "icon": "./assets/logos/Logo_play_store.png",
     "userInterfaceStyle": "light",
@@ -20,11 +20,14 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/logos/logo_complet.png",
+        "foregroundImage": "./assets/logos/Logo_play_store.png",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "package": "com.benjobolo.JeuxDeSoireeNew"
+      "package": "com.benjobolo.JeuxDeSoireeNew",
+      "compileSdkVersion": 35,
+      "targetSdkVersion": 35,
+      "supports16KbPages": true
     },
     "web": {
       "favicon": "./assets/favicon.png"

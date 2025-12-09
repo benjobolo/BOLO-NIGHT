@@ -11,9 +11,51 @@ const ContactForm: React.FC<ContactFormProps> = ({ visible, onClose }) => {
   const [subject, setSubject] = useState('');
   const [message, setMessage] = useState('');
   const [email, setEmail] = useState('');
+  const [status, setStatus] = useState<'idle' | 'success' | 'error'>('idle');
+  const [loading, setLoading] = useState(false);
 
   const isSendDisabled = subject.trim() === '' || message.trim() === '';
 
+
+  const sendEmail = async () => {
+    setLoading(true);
+    setStatus('idle');
+    const endpoint = 'https://formcarry.com/s/M9mV8oS0rc_'; // Mets ton endpoint ici
+  
+    const data = {
+      type: 'contact',
+      subject: 'Contactez nous : ' + subject,
+      message,
+      email,
+    };
+  
+    try {
+      const response = await fetch(endpoint, {
+        method: 'POST',
+        headers: {
+          'Accept': 'application/json',
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(data),
+      });
+  
+      const resJson = await response.json();
+      console.log('Formcarry response:', response.status, resJson);
+  
+      if (response.ok) {
+        setStatus('success');
+        setSubject('');
+        setMessage('');
+        setEmail('');
+        setTimeout(() => setStatus('idle'), 2000);
+      } else {
+        setStatus('error');
+      }
+    } catch (error) {
+      setStatus('error');
+    }
+    setLoading(false);
+  };
   return (
     <Modal
       visible={visible}
@@ -63,16 +105,28 @@ const ContactForm: React.FC<ContactFormProps> = ({ visible, onClose }) => {
               keyboardType="email-address"
               autoCapitalize="none"
             />
+            {status === 'success' && (
+              <Text style={{ color: 'green', textAlign: 'center', marginBottom: 10 }}>
+                Message bien envoyé !
+              </Text>
+            )}
+            {status === 'error' && (
+              <Text style={{ color: 'red', textAlign: 'center', marginBottom: 10 }}>
+                Une erreur est survenue, réessayez plus tard
+              </Text>
+            )}
             <View style={styles.buttonRow}>
               <TouchableOpacity style={styles.cancelButton} onPress={onClose}>
                 <Text style={styles.cancelButtonText}>Annuler</Text>
               </TouchableOpacity>
               <TouchableOpacity
-                style={[styles.sendButton, isSendDisabled && styles.sendButtonDisabled]}
-                disabled={isSendDisabled}
-                onPress={() => {}}
+                style={[styles.sendButton, (isSendDisabled || loading) && styles.sendButtonDisabled]}
+                disabled={isSendDisabled || loading}
+                onPress={sendEmail}
               >
-                <Text style={styles.sendButtonText}>Envoyer</Text>
+                <Text style={styles.sendButtonText}>
+                  {loading ? 'Envoi...' : 'Envoyer'}
+                </Text>
               </TouchableOpacity>
             </View>
           </View>

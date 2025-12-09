@@ -12,6 +12,7 @@ import MemoryScreen from './src/screens/Memory/MemoryScreen';
 import PMUScreen from './src/screens/PMU/PMUScreen';
 import PurpleScreen from './src/screens/Purple/PurpleScreen';
 import Settings from './src/screens/Settings/SettingsScreen';
+import FingerScreen from './src/screens/Fingers/FingerScrenn';
 
 import DiceScreen from './src/screens/DiceGame/DiceGameScreen';
 import { usePreloadAssets } from './src/hooks/usePreloadAssets';
@@ -57,6 +58,7 @@ export default function App() {
           <Stack.Screen name="PMU" component={PMUScreen} />
           <Stack.Screen name="Purple" component={PurpleScreen} />
           <Stack.Screen name="Settings" component={Settings} />
+         <Stack.Screen name="Finger" component={FingerScreen} /> 
 
         </Stack.Navigator>
         <StatusBar style="light" />

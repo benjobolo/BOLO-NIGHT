@@ -6,6 +6,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { RootStackParamList } from '../navigation/AppNavigator';
 import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
+import FontAwesome from '@expo/vector-icons/FontAwesome';
 
 
 interface GamesScreenProps {
@@ -46,7 +47,7 @@ const mockGames = [
     title: 'Memory',
     description: 'Jeu d\'alcool où il faut mémoriser des cartes',
     icon: 'game-controller',
-    customIcon:true,
+    customIcon:"card",
     color: '#C70505',
   },
   {
@@ -54,19 +55,28 @@ const mockGames = [
     title: 'PMU 🐎',
     description: 'Jeu de course avec des cartes',
     icon: 'game-controller',
-    customIcon:true,
+    customIcon:"card",
     color: '#82423A',
   },  {
     id: '7',
     title: 'Purple',
     description: 'Jeu de cartes et de chance',
     icon: 'game-controller',
-    customIcon:true,
+    customIcon:"card",
     color: '#510557',
     gradientColors: ['#510557', '#000', '#e62200'],
     gradientStart: { x: 0.85, y: 0.85 },
     gradientEnd: { x: 0.15, y: 0.15 },
   },
+
+  /**{
+    id: '8',
+    title: 'Doigt(s) aléatoire',
+    description: "Posez vos doigts sur l'écran et laisser faire le hasard",
+    icon: 'game-controller',
+    customIcon:"finger",
+    color: '#62635D',
+  },*/
   
   
 
@@ -92,6 +102,8 @@ export default function GamesScreen({ navigation }: GamesScreenProps) {
           navigation.navigate('PMU');
         } else if (item.id === '7') {
           navigation.navigate('Purple');
+        }else if (item.id === '8') {
+          navigation.navigate('Finger');
         }
       }}
     >
@@ -102,11 +114,13 @@ export default function GamesScreen({ navigation }: GamesScreenProps) {
         style={styles.gameCardGradient}
       >
         <View style={styles.gameIcon}>
-          {item.customIcon ?(
+          {item.customIcon === "card" ?(
+            
             <MaterialCommunityIcons name="cards-playing" size={32} color="black" />
-          ) :(
-          <Ionicons name={item.icon as any} size={32} color="#FFFFFF" />
-          )}
+          ) : item.customIcon==="finger"?(
+            <FontAwesome name="hand-o-up" size={24} color="black" />
+          )
+          :<Ionicons name={item.icon as any} size={32} color="#FFFFFF" /> }
         </View>
         <View style={styles.gameInfo}>
           <Text style={styles.gameTitle}>{item.title}</Text>
